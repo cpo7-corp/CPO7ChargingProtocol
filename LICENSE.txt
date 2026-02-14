@@ -1,0 +1,24 @@
+Copyright (c) 2025 CPO7 Charging Protocol
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, distribute, and/or modify the Software, subject to the following conditions:
+
+1. This permission applies under the current version of this license, which is free of charge. This permission is granted conditionally, and may be revoked or modified by updated license terms.
+
+2. The copyright holder reserves the right to change the terms of this license
+   at any time, including (but not limited to) introducing fees, subscriptions,
+   or other commercial terms.
+
+3. Continued use of the Software after such changes constitutes acceptance of the new terms,
+   including payment of any required fees.
+
+4. Users are responsible for checking for updates to the license, which will be published
+   in this repository. If a user does not agree to the new terms, they must stop using the Software.
+
+5. The Software is provided "as is", without warranty of any kind, express or implied.
+
+
+---
+
+By using this Software, you agree to the above terms.
